@@ -1,5 +1,8 @@
 from django.urls import path
 from . import views
 urlpatterns = [
-    path('',views.blog_index,name="index"),
+    path('blog/',views.blog_index,name="index"),
+    path('login/',views.login,name="login"),
+    path('signup/',views.signup,name="signup"),
+    path('header/',views.test,name="test"),
 ]
